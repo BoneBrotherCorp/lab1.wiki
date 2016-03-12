@@ -4,4 +4,4 @@
 
 ***
 
-* <h6>What we have learnt from</h6>
+* <h6>What we have learnt</h6>
